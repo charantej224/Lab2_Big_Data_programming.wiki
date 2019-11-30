@@ -120,7 +120,7 @@ Algorithm
 
 ### Question3  
 **Problem Statement**   
-Perform Word-Count on Twitter Streaming Data using Spark.
+Perform Word-Count on Twitter Streaming Data using Spark.  
 **Algorithm**  
 Step1: Establish a server module which can use tweepy and use the authentication token created by twitter Developer API. This streams the data from the twitter based on the filters provided. The filters provided in our case are ['ghost', 'demon', 'mystery']. .  The same data streamed from Twitter developer API writes it back to TCP socket. 
 Step2: This socket is further heard from the client which stream it as RDD (resilient data set). Streaming in apache spark works as a micro batch, so after 10 seconds an RDD would be streamed. Such RDD would be used for processing word count using RDD data set.
