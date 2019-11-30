@@ -30,60 +30,58 @@ Its known scenario, how the data transfer flows between systems. Most of them ar
 ### Question1
 **Problem Statement**  
 Finding Mutual Friends from facebook. Below is the example of how the algorithm should actually work.
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question1/Screenshot%20from%202019-11-22%2000-03-03.png)  
 
 **Algorithm**  
 
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question1/Screenshot%20from%202019-11-22%2000-16-40.png)  
 
 The algorithm looks at the input which is present in the format below.
-
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question1/Screenshot%20from%202019-11-22%2000-06-26.png)  
 The algorithm goes through every line and splits spaces and groups by key to arrive at values as below:
 
+A B C D E F  
+B A C D  
+C A B E  
+D A E F  
+F D  
 
-A B C D E F
-B A C D
-C A B E
-D A E F
-F D
 
+Keys are grouped by values. Then the friends are grouped as below with keys being in the order. So eventually this combination will be further mapped as below.  
+A B - B C D E F  
+A C - B C D E F  
+A D - B C D E F  
+A E - B C D E F  
+A F - B C D E F  
 
-Keys are grouped by values. Then the friends are grouped as below with keys being in the order. So eventually this combination will be further mapped as below.
-A B - B C D E F
-A C - B C D E F
-A D - B C D E F
-A E - B C D E F
-A F - B C D E F
+A B - A C D  
+B C - A C D  
+B D - A C D  
+  
+A C - A B E  
+B C - A B E  
+C E - A B E  
 
-A B - A C D
-B C - A C D
-B D - A C D
+A D -  A E F  
+D E -  A E F  
+D F -  A E F  
 
-A C - A B E
-B C - A B E
-C E - A B E
-
-A D -  A E F
-D E -  A E F
-D F -  A E F
-
-F D - 
-
+F D -   
+  
 The values are now reduced by key, and the intersection of the values from the two keys are supposed to be mutual friends for the two profiles. 
 
-
-
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question1/Screenshot%20from%202019-11-22%2000-06-42.png)
+  
 
 **Results**  
-Sample Input :
-
-Sample Output:
-
-Real Data Input:
-
-Real Output:
-
-
-
-
+Sample Input :  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question1/Screenshot%20from%202019-11-22%2000-18-55.png)  
+Sample Output:  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question1/Screenshot%20from%202019-11-22%2000-06-42.png)  
+Real Data Input:  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question1/Screenshot%20from%202019-11-22%2000-20-01.png)  
+Real Output:  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question1/Screenshot%20from%202019-11-22%2000-20-48.png)  
 
 ### Question2  
 **Problem Statement**  
