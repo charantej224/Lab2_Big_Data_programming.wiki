@@ -144,12 +144,13 @@ State importance of using graphx on the chosen dataset
 
 **Algorithm**  
 Perform Page Rank
-Considering NashVille Meetup dataset for applying.
-DataSet: meta-groups.csv - Provides the meta data of the edges, which means its provides information about the vertices connecting the edges. This dataset can be used as vertices. 
-DataSet: group-edges.csv - Provides the group edges, where it provides information on the vertices connecting to different edges. It also means to provide the weights related to both edges. 
-
-
-
+Considering NashVille Meetup dataset for applying.  
+DataSet: meta-groups.csv - Provides the meta data of the edges, which means its provides information about the vertices connecting the edges. This dataset can be used as vertices.   
+DataSet: group-edges.csv - Provides the group edges, where it provides information on the vertices connecting to different edges. It also means to provide the weights related to both edges.   
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question4/Screenshot%20from%202019-11-22%2002-13-53.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question4/Screenshot%20from%202019-11-22%2002-14-02.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question4/Screenshot%20from%202019-11-22%2002-14-10.png)  
+ 
 **State importance of using graphx on the chosen dataset:**   
 Graph is a way of structuring data, where every entity is considered as a VERTEX, and the connection between two nodes is represented as an EDGE. When bringing this analogy to real world scenario of the chosen data set, a meetup group can be considered as VERTEX and if two meetup groups are known to each other they can be represented as an EDGE. 
 
@@ -165,14 +166,14 @@ In another practical case, supposing A wants to find out mutual connections with
 **Results**  
 After run is commenced. The details of the data frame with respect to its schema is printed. But for graph to be created we need data frames of vertices to have unique identifier (id column) and edge should have src and destination as must. Hence, subsequent screenshot shows how the vertices are renamed before preparing graph.  
 
-PageRank algorithm is used from the predefined methods. Pagerank algorithm also works for google searching. In a nutshell, page rank is algorithm which rank pages, so the best ranked pages would be available at the user’s hand on searching of the specific topic. Page rank internally works by identifying how much a page is referred in other site which makes it highly rated and algorithm believes it as best resource to be served to the user.   
-
-
-
-
-
-
-
+PageRank algorithm is used from the predefined methods. Pagerank algorithm also works for google searching. In a nutshell, page rank is algorithm which rank pages, so the best ranked pages would be available at the user’s hand on searching of the specific topic. Page rank internally works by identifying how much a page is referred in other site which makes it highly rated and algorithm believes it as best resource to be served to the user.  
+ 
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question4/Screenshot%20from%202019-11-22%2002-24-17.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question4/Screenshot%20from%202019-11-22%2002-24-27.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question4/Screenshot%20from%202019-11-22%2002-24-34.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question4/Screenshot%20from%202019-11-22%2002-24-47.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question4/Screenshot%20from%202019-11-22%2002-24-57.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question4/Screenshot%20from%202019-11-22%2002-25-03.png)  
 
 ## Limitations
 * Python API for graph frames failed several times loading JVM and thus we need to resort to using scala over python for question4. 
