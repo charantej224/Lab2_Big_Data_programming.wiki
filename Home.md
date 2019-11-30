@@ -28,10 +28,10 @@ Its known scenario, how the data transfer flows between systems. Most of them ar
 
 ## Challenges
 ### Question1
-**Problem Statement**
+**Problem Statement**  
 Finding Mutual Friends from facebook. Below is the example of how the algorithm should actually work.
 
-**Algorithm**
+**Algorithm**  
 
 
 The algorithm looks at the input which is present in the format below.
@@ -72,7 +72,7 @@ The values are now reduced by key, and the intersection of the values from the t
 
 
 
-**Results**
+**Results**  
 Sample Input :
 
 Sample Output:
@@ -85,8 +85,8 @@ Real Output:
 
 
 
-### Question2
-**Problem Statement**
+### Question2  
+**Problem Statement**  
 Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.
 Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
 Perform  any  5  queries  in  Spark  RDD’s  and  Spark  Data  Frames.  Compare  the results.(  for  e.g. Selecting  no  of  times  Brazil  won  the  World  Cup  ,  Selecting  the Argentina WorldCup statistics etc)
@@ -95,7 +95,7 @@ Algorithm
 
 
 
-**Results**
+**Results**  
 
 
 
@@ -115,10 +115,10 @@ Algorithm
 
 
 
-### Question3
-**Problem Statement**
+### Question3  
+**Problem Statement**   
 Perform Word-Count on Twitter Streaming Data using Spark.
-**Algorithm**
+**Algorithm**  
 Step1: Establish a server module which can use tweepy and use the authentication token created by twitter Developer API. This streams the data from the twitter based on the filters provided. The filters provided in our case are ['ghost', 'demon', 'mystery']. .  The same data streamed from Twitter developer API writes it back to TCP socket. 
 Step2: This socket is further heard from the client which stream it as RDD (resilient data set). Streaming in apache spark works as a micro batch, so after 10 seconds an RDD would be streamed. Such RDD would be used for processing word count using RDD data set.
 
@@ -126,7 +126,7 @@ Step2: This socket is further heard from the client which stream it as RDD (resi
 
 
 
-**Results:**
+**Results:**   
 
 
 
@@ -136,12 +136,12 @@ Step2: This socket is further heard from the client which stream it as RDD (resi
 
 
 ### Question4
-**Problem Statement**
+**Problem Statement**  
 Perform the following tasks
 Perform Page Rank
 State importance of using graphx on the chosen dataset
 
-**Algorithm**
+**Algorithm**  
 Perform Page Rank
 Considering NashVille Meetup dataset for applying.
 DataSet: meta-groups.csv - Provides the meta data of the edges, which means its provides information about the vertices connecting the edges. This dataset can be used as vertices. 
@@ -149,7 +149,7 @@ DataSet: group-edges.csv - Provides the group edges, where it provides informati
 
 
 
-State importance of using graphx on the chosen dataset:
+**State importance of using graphx on the chosen dataset:**   
 Graph is a way of structuring data, where every entity is considered as a VERTEX, and the connection between two nodes is represented as an EDGE. When bringing this analogy to real world scenario of the chosen data set, a meetup group can be considered as VERTEX and if two meetup groups are known to each other they can be represented as an EDGE. 
 
 In practical sense, supposing a meetup group A (who is focussed on travelling) to meet B (who is focussed on buying/selling) to get some details of the events. We can represent this need by a shortest path algorithm which can be analyzed in three ways. 
@@ -159,9 +159,9 @@ Case 3: A is not a connection of B, it means, there is no way A can reach B, thi
 
 In another practical sense, A finds out that, there are a number of groups who are focussed on social events. So, A wants to find out who is the most active group which conducts social events meetup group, So, a page rank algorithm will help to rate the meetup group, which seemed to be the busiest. 
 
-In another practical case, supposing A wants to find out mutual connections with B, so that a combined event could be held, it can be done by identifying the closed cycles between number of meetup groups which should be a good place to start a group combined events. If A wants to limit his to 2 other partners, then possibly we could also used triangles count algorithm to find out who could he really host events with.
+In another practical case, supposing A wants to find out mutual connections with B, so that a combined event could be held, it can be done by identifying the closed cycles between number of meetup groups which should be a good place to start a group combined events. If A wants to limit his to 2 other partners, then possibly we could also used triangles count algorithm to find out who could he really host events with.  
 
-**Results**
+**Results**  
 After run is commenced. The details of the data frame with respect to its schema is printed. But for graph to be created we need data frames of vertices to have unique identifier (id column) and edge should have src and destination as must. Hence, subsequent screenshot shows how the vertices are renamed before preparing graph.  
 
 PageRank algorithm is used from the predefined methods. Pagerank algorithm also works for google searching. In a nutshell, page rank is algorithm which rank pages, so the best ranked pages would be available at the user’s hand on searching of the specific topic. Page rank internally works by identifying how much a page is referred in other site which makes it highly rated and algorithm believes it as best resource to be served to the user.   
