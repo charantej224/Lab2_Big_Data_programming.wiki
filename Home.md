@@ -162,9 +162,9 @@ In another practical sense, A finds out that, there are a number of groups who a
 In another practical case, supposing A wants to find out mutual connections with B, so that a combined event could be held, it can be done by identifying the closed cycles between number of meetup groups which should be a good place to start a group combined events. If A wants to limit his to 2 other partners, then possibly we could also used triangles count algorithm to find out who could he really host events with.
 
 **Results**
-After run is commenced. The details of the data frame with respect to its schema is printed. But for graph to be created we need data frames of vertices to have unique identifier (id column) and edge should have src and destination as must. Hence, subsequent screenshot shows how the vertices are renamed before preparing graph.
+After run is commenced. The details of the data frame with respect to its schema is printed. But for graph to be created we need data frames of vertices to have unique identifier (id column) and edge should have src and destination as must. Hence, subsequent screenshot shows how the vertices are renamed before preparing graph.  
 
-PageRank algorithm is used from the predefined methods. Pagerank algorithm also works for google searching. In a nutshell, page rank is algorithm which rank pages, so the best ranked pages would be available at the user’s hand on searching of the specific topic. Page rank internally works by identifying how much a page is referred in other site which makes it highly rated and algorithm believes it as best resource to be served to the user. 
+PageRank algorithm is used from the predefined methods. Pagerank algorithm also works for google searching. In a nutshell, page rank is algorithm which rank pages, so the best ranked pages would be available at the user’s hand on searching of the specific topic. Page rank internally works by identifying how much a page is referred in other site which makes it highly rated and algorithm believes it as best resource to be served to the user.   
 
 
 
@@ -174,14 +174,14 @@ PageRank algorithm is used from the predefined methods. Pagerank algorithm also 
 
 
 ## Limitations
-Python API for graph frames failed several times loading JVM and thus we need to resort to using scala over python for question4. 
-Mitigations attempted: Applied pyspark to load from spark with --packages names with graphframe dependencies.
-Streaming of Twitter is not real time and could be directly attempted with RDD, but rather the streamed data is pushed into socket and then streaming is applied on the top of sockets. 
-Scala has twitter utls API non functional, hence forcing us to resort to the python way of streaming the data. 
-Mitigation : from through search of stack overflow it has been identified the version of the API are not stable enough to proceed development with it, causing it to exhibit inconsistent behavior.
-Streaming of API is not really a real time operation, rather its a near real time scenario, where RDD are processed in batches after the data is streamed. 
-This echo system demands a fully capable computing system, where lack of resources has troubled us to run high end volumes of data in twittter. 
-Several versions of each system of the framework used in scala has resulted in not being stable. 
+* Python API for graph frames failed several times loading JVM and thus we need to resort to using scala over python for question4. 
+* Mitigations attempted: Applied pyspark to load from spark with --packages names with graphframe dependencies.
+* Streaming of Twitter is not real time and could be directly attempted with RDD, but rather the streamed data is pushed into socket and then streaming is applied on the top of sockets. 
+* Scala has twitter utls API non functional, hence forcing us to resort to the python way of streaming the data. 
+* Mitigation : from through search of stack overflow it has been identified the version of the API are not stable enough to proceed development with it, causing it to exhibit inconsistent behavior.
+* Streaming of API is not really a real time operation, rather its a near real time scenario, where RDD are processed in batches after the data is streamed. 
+* This echo system demands a fully capable computing system, where lack of resources has troubled us to run high end volumes of data in twittter. 
+* Several versions of each system of the framework used in scala has resulted in not being stable. 
 
 
 
