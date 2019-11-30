@@ -125,19 +125,17 @@ Perform Word-Count on Twitter Streaming Data using Spark.
 Step1: Establish a server module which can use tweepy and use the authentication token created by twitter Developer API. This streams the data from the twitter based on the filters provided. The filters provided in our case are ['ghost', 'demon', 'mystery']. .  The same data streamed from Twitter developer API writes it back to TCP socket. 
 Step2: This socket is further heard from the client which stream it as RDD (resilient data set). Streaming in apache spark works as a micro batch, so after 10 seconds an RDD would be streamed. Such RDD would be used for processing word count using RDD data set.
 
-
-
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question3/Screenshot%20from%202019-11-22%2002-02-54.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question3/Screenshot%20from%202019-11-22%2002-03-01.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question3/Screenshot%20from%202019-11-22%2002-03-11.png)  
 
 
 **Results:**   
-
-
-
-
-
-
-
-
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question3/Screenshot%20from%202019-11-22%2002-03-37.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question3/Screenshot%20from%202019-11-22%2002-03-46.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question3/Screenshot%20from%202019-11-22%2002-03-53.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question3/Screenshot%20from%202019-11-22%2002-04-03.png)  
+ 
 ### Question4
 **Problem Statement**  
 Perform the following tasks
