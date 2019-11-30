@@ -18,11 +18,11 @@
 ## Topics of interest
 ### Spark streaming
 Spark streaming is an extensible version of the spark core to analyse data in real time  streams. This can be realised in addition with high level functions like map, filter, reduce. This real time streams can also be fed to machine level algorithms to provide a sense of analytics in real time. However, spark streaming is not really a real time stream, it is provided a batch but very micro in nature which mimics it be a live stream.
-Graphx  
+### Graphx 
 Graph is a defined structure of how data is stored. The most complex real life scenarios are represented in Graph for the ability to traverse through it and bring in a meaningful information. This capabilities of graph is extended into spark echo system with the help of Graphx API. This API is used to analyse real time or static data stream to understand several parameters like page rank, number of closed cycles. 
-Spark sql  
+### Spark sql  
 SQL means a structured query language, but hadoop being a file system in nature, there is a definite need to transition the age old users of relational database towards the big data. This is simply enabled by adding sql type language to query data with serious volumes of hadoop storage data in a format of sql.
-Socket programming  
+### Socket programming  
 Its known scenario, how the data transfer flows between systems. Most of them are through socket. In this Lab purposes, we have used tweepy to stream the data through the twitter developer APIs. Then the streamed data is then written over a socket which would listened by a pyspark powered client. With usage of high functions of Map and reduce, we could deduce the word count.   
 
 
