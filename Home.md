@@ -189,26 +189,26 @@ Several versions of each system of the framework used in scala has resulted in n
 
 
 **Question 1**  
-Design : Charan 60%, Prudhvi 20%,Nikitha 20%
-Build : Charan 60%, Prudhvi 20%,Nikitha 20%
-Documentation : Prudhvi 100%
-Github wiki - Nikitha - 100%  
+Design : Charan 60%, Prudhvi 20%,Nikitha 20%  
+Build : Charan 60%, Prudhvi 20%,Nikitha 20%  
+Documentation : Prudhvi 100%  
+Github wiki - Nikitha - 100%    
 **Question 2**  
-Design : Nikitha 50%, Prudhvi 30%, Charan 20%
-Build : Nikitha 50%, Prudhvi 50%
-Documentation : Prudhvi 100%
-Github wiki - Nikitha 100%  
+Design : Nikitha 50%, Prudhvi 30%, Charan 20%  
+Build : Nikitha 50%, Prudhvi 50%  
+Documentation : Prudhvi 100%  
+Github wiki - Nikitha 100%    
 **Question 3**  
-Design : Charan 40%, Prudhvi 20%, Nikitha 20%
-Build : Charan 100%
-Documentation : Prudhvi 30%, Charan - 20%, Nikitha 50% 
-Github wiki - Prudhvi - 50%, Nikitha - 50%  
+Design : Charan 40%, Prudhvi 20%, Nikitha 20%  
+Build : Charan 100%  
+Documentation : Prudhvi 30%, Charan - 20%, Nikitha 50%   
+Github wiki - Prudhvi - 50%, Nikitha - 50%    
 **Question 4**  
-Design : Charan 50%, Prudhvi 30% Niktha - 50%
-Build : Charan 70% Prudhvi - 15% Nikitha 15%
-Documentation : Prudhvi 35%, NIkitha 35% Charan 30%
-Github wiki - Prudhvi - 50%, Nikitha - 50%
-Graph explanation - Prudhvi 40%, NIkitha 40% Charan 20%  
+Design : Charan 50%, Prudhvi 30% Niktha - 50%  
+Build : Charan 70% Prudhvi - 15% Nikitha 15%  
+Documentation : Prudhvi 35%, NIkitha 35% Charan 30%  
+Github wiki - Prudhvi - 50%, Nikitha - 50%  
+Graph explanation - Prudhvi 40%, NIkitha 40% Charan 20%    
 
 
 ## References
