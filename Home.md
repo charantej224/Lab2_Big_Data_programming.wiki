@@ -88,30 +88,35 @@ Real Output:
 Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.
 Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
 Perform  any  5  queries  in  Spark  RDD’s  and  Spark  Data  Frames.  Compare  the results.(  for  e.g. Selecting  no  of  times  Brazil  won  the  World  Cup  ,  Selecting  the Argentina WorldCup statistics etc)
-Algorithm
-
-
-
+Algorithm  
+ 
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-13-33.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-13-42.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-13-52.png)  
 
 **Results**  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-16-22.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-16-31.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-16-35.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-16-44.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-18-55.png)   
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-19-03.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-19-13.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-19-20.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-19-26.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-19-32.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-19-42.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-48-46.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-48-57.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-49-14.png)   
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-49-29.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-49-38.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-50-06.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-52-02.png)   
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-52-13.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-52-24.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-52-35.png)  
+![](https://github.com/charantej224/Lab2_Big_Data_programming/blob/master/images/Question2/Screenshot%20from%202019-11-22%2001-52-44.png)  
 
 ### Question3  
 **Problem Statement**   
